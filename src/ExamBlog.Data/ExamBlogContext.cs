@@ -59,8 +59,8 @@ namespace ExamBlog.Data
                 {
                     modifieldDateProp.SetValue(entityEntry.Entity, DateTime.Now);
                 }
-            } 
-              return base.SaveChangesAsync(cancellationToken);  
+            }
+            return base.SaveChangesAsync(acceptALlChangesOnSuccess,cancellationToken);
         }
 
         protected ExamBlogContext()

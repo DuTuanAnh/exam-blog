@@ -1,0 +1,1 @@
+dotnet dev-cert https --trust
