@@ -11,6 +11,7 @@ import { ToastModule } from 'primeng/toast';
 import { MessageService } from 'primeng/api';
 import { AdminApiAuthApiClient } from './api/admin-api.service.generated';
 import { AlertService } from './shared/services/alert.service';
+import { TokenStorageService } from './shared/services/token-storage.service';
 
 
 @Component({
@@ -20,7 +21,7 @@ import { AlertService } from './shared/services/alert.service';
     <router-outlet></router-outlet>`,
     imports: [RouterOutlet,ToastModule,],
     providers: [MessageService, AlertService,
-    AdminApiAuthApiClient,]
+    AdminApiAuthApiClient, TokenStorageService]
 })
 export class AppComponent implements OnInit {
   title = 'Exam Blog Admin UI';
